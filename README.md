@@ -1,16 +1,21 @@
-## Hi there 👋
+# 段晓翔 · 产品设计 / 智能硬件
 
-<!--
-**dxx399007-cmd/dxx399007-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+仲恺农业工程学院何香凝艺术设计学院产品设计本科，2027届，现居广州。
+方向：智能产品、用户需求研究与 AI 应用。喜欢把东西做成实物、调通功能。
 
-Here are some ideas to get you started:
+## 项目
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **智能植物养护系统**（2025，个人独立完成）：传感采集、状态显示、外壳设计、3D 打印装配全流程。
+- **智能擀面机**（2026，队长）：中国大学生机械工程创新创意大赛区域选拔赛三等奖。
+- **海洋牧场模块化能源浮标**（毕业设计，进行中）：模块化能源浮标数字方案与局部实物样件，含线圈绕制与支座结构。
+
+## 技能
+
+- Rhino、SolidWorks 熟练；KeyShot / Photoshop / Illustrator 基础；Figma 了解
+- Arduino、传感器、3D 打印原型
+- 日常使用 Claude Code、Codex 等智能体工具协作开发
+
+## 联系
+
+- 邮箱：3489896975@qq.com
+- 广州 / 深圳，每周 4 天实习，连续 4 个月
